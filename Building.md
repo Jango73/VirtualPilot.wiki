@@ -14,7 +14,7 @@ The procedure here should be the same as above, but has not been tested yet.
 ## FAQ
 
 **Q**. **Why can't I build using shadow build?**  
-**A**. The project has dependencies on submodules, i.e quick3d and qt-plus. When those are finished building, the resulting library (.dll or .so) is copied to the bin folder of VirtualPilot. This copy does not work with shadow build, I did not take the time to understand why and fix it yet. But it is just a matter of using the correct paths...
+**A**. The project has dependencies on submodules, i.e **quick3d** and **qt-plus**. When those are finished building, the resulting library (.dll or .so) is copied to the **bin** folder of VirtualPilot. This copy does not work with shadow build, I did not take the time to understand why and fix it yet. But it is just a matter of using the correct paths...
 
 **Q**. **Why do my changes to some file in qt-plus or Quick3d don't show up at runtime?**  
 **A**. The library was probably not copied to the **bin** folder of Virtual Pilot after build.  
